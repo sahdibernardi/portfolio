@@ -29,6 +29,19 @@ export type ProjectProps = {
 export const projects = [
     {
         id: 0,
+        name: "Lopti AI",
+        description:
+            "AI Platform for legal agents to automate their workflow, build legal documents and improve their productivity.",
+        technologies: [SiTypescript, SiNextdotjs, SiReact, SiTailwindcss],
+        techNames: ["TypeScript", "Next", "React", "Tailwind"],
+        techLinks: ["https://www.typescriptlang.org/", "https://nextjs.org/", "https://reactjs.org/", "https://tailwindcss.com/"],
+        github: "",
+        demo: "https://lopti.ai/",
+        image: "/projects/lopti.png",
+        available: true,
+    },
+    {
+        id: 1,
         name: "RD Station Marketing",
         description:
             "Largest Marketing Platform in LATAM with over 60.000 active users.",
@@ -41,7 +54,7 @@ export const projects = [
         available: true,
     },
     {
-        id: 1,
+        id: 2,
         name: "Tangram Design System",
         description:
             "Open source Design System with over 64 components",
@@ -54,7 +67,7 @@ export const projects = [
         available: true,
     },
     {
-        id: 2,
+        id: 3,
         name: "RD Station Conversas",
         description:
             "Single platform to manage conversations in WhatsApp, Instagram DM, Messenger, Email and chat-bots",
@@ -67,7 +80,7 @@ export const projects = [
         available: true,
     },
     {
-        id: 3,
+        id: 4,
         name: "Website Talita Faraco Cantelli",
         description:
             "With LCP of 0.70s, a fast and responsive website to psychologist Talita F Cantelli",
@@ -80,7 +93,20 @@ export const projects = [
         available: true,
     },
     {
-        id: 4,
+        id: 5,
+        name: "Website AIRE",
+        description:
+            "A fast and responsive website for AIRE cardiovascular physiotherapy",
+        technologies: [SiTypescript, SiNextdotjs, SiReact, SiTailwindcss],
+        techNames: ["TypeScript", "Next", "React", "Tailwind"],
+        techLinks: ["https://www.typescriptlang.org/", "https://nextjs.org/", "https://reactjs.org", "https://tailwindcss.com/"],
+        github: "https://github.com/sahdibernardi/aire-website",
+        demo: "https://www.airecardiopulmonar.com.br/",
+        image: "/projects/aire.png",
+        available: true,
+    },
+    {
+        id: 6,
         name: "Truther",
         description:
             "Crypto App integrated to brazil's banking systems that allows to transform PIX into USDT and Bitcoin",
@@ -93,7 +119,7 @@ export const projects = [
         available: true,
     },
     {
-        id: 5,
+        id: 7,
         name: "BCX Corretora",
         description:
             "Crypto exchange banking system directed to long-term investments and trade",
@@ -106,7 +132,7 @@ export const projects = [
         available: true,
     },
     {
-        id: 6,
+        id: 8,
         name: "Nectus",
         description:
             "Mental health App and NGO. Focused on integral heathcare of workers",
@@ -118,17 +144,17 @@ export const projects = [
         image: "/projects/nectus.png",
         available: true,
     },
-    {
-        id: 7,
-        name: "DoDoor",
-        description:
-            "Rental App to rent comercial spaces by hour",
-        technologies: [SiTypescript, SiReact, SiNodedotjs, SiNestjs],
-        techNames: ["Typescript", "React", "Node", "Nest"],
-        techLinks: ["https://www.typescriptlang.org/", "https://reactjs.org/", "https://nodejs.org/", "https://nestjs.com/"],
-        github: "https://github.com/sahdibernardi/dodoor-backend",
-        demo: "https://dodoor.com.br/",
-        image: "/projects/dodoor.png",
-        available: true,
-    },
+    // {
+    //     id: 9,
+    //     name: "DoDoor",
+    //     description:
+    //         "Rental App to rent comercial spaces by hour",
+    //     technologies: [SiTypescript, SiReact, SiNodedotjs, SiNestjs],
+    //     techNames: ["Typescript", "React", "Node", "Nest"],
+    //     techLinks: ["https://www.typescriptlang.org/", "https://reactjs.org/", "https://nodejs.org/", "https://nestjs.com/"],
+    //     github: "https://github.com/sahdibernardi/dodoor-backend",
+    //     demo: "https://dodoor.com.br/",
+    //     image: "/projects/dodoor.png",
+    //     available: true,
+    // },
 ];

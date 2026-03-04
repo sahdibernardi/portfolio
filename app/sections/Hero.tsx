@@ -27,7 +27,7 @@ const Hero = () => {
                         wordSpace={"mr-[10px]"}
                         charSpace={"mr-[0.001em]"}
                     />
-                    <span className="text-xl">{"I bring innovative business to life as a Full-Stack Software Engineer specialized in React/Node applications."}</span>               
+                    <span className="text-xl">{"I bring innovative business to life as a Frontend Software Engineer specialized in React/Next.js applications."}</span>               
                 </div>
             </div>
         </motion.section>
