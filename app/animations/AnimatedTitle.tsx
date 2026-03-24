@@ -27,9 +27,6 @@ export default function AnimatedTitle({
         if (inView) {
             ctrls.start("visible");
         }
-        if (!inView) {
-            ctrls.start("hidden");
-        }
     }, [ctrls, inView]);
 
     const wordAnimation = {
