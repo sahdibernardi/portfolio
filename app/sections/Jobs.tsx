@@ -15,12 +15,14 @@ const Jobs = () => {
             <AnimatedTitle
                 text="Work Experience"
                 className={
-                    "mb-10 text-left text-[40px] font-bold leading-[0.9em] tracking-tighter text-[#e4ded7] sm:text-[45px] md:mb-16 md:text-[60px] lg:text-[80px]"
+                    "mb-10 text-center sm:text-left text-[32px] font-bold leading-[0.9em] tracking-tighter text-[#e4ded7] sm:text-[45px] md:mb-16 md:text-[60px] lg:text-[80px]"
                 }
                 wordSpace={"mr-[14px]"}
                 charSpace={"mr-[0.001em]"}
             />
-            {jobs.map((job, i) => <JobCard key={i} job={job}/>)}
+            <div className="w-[90%] mx-auto lg:max-w-[1200px]">
+                {jobs.map((job, i) => <JobCard key={i} job={job}/>)}
+            </div>
         </section>
     );
 };

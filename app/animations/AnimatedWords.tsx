@@ -12,15 +12,12 @@ const AnimatedWords: React.FC<AnimatedWordsProps> = ({ title, style }) => {
 
     const { ref, inView } = useInView({
         threshold: 0.5,
-        triggerOnce: false,
+        triggerOnce: true,
     });
 
     useEffect(() => {
         if (inView) {
             ctrls.start("animate");
-        }
-        if (!inView) {
-            ctrls.start("initial");
         }
     }, [ctrls, inView]);
 

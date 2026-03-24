@@ -33,7 +33,8 @@
     height: var(--height);
     position: absolute;
     pointer-events: none;
-    opacity: 0.13;
+    opacity: 0.18;
+    mix-blend-mode: soft-light;
 }
 
 .border {

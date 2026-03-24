@@ -28,11 +28,6 @@ const PreLoader: React.FC = () => {
                     stagger: 0.2,
                     ease: "Power3.easeOut",
                 })
-                .to("body", {
-                    duration: 0.01,
-                    css: { overflowY: "scroll" },
-                    ease: "power3.inOut",
-                })
                 .from(".sub", {
                     duration: 1,
                     opacity: 0,

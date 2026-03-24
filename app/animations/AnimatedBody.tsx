@@ -17,15 +17,12 @@ export default function AnimatedBody({
 
     const { ref, inView } = useInView({
         threshold: 0.1,
-        triggerOnce: false,
+        triggerOnce: true,
     });
 
     useEffect(() => {
         if (inView) {
             ctrls.start("visible");
-        }
-        if (!inView) {
-            ctrls.start("hidden");
         }
     }, [ctrls, inView]);
 

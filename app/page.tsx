@@ -1,6 +1,6 @@
 "use client";
-import React, {useState} from "react";
-import { useEffectOnce, useEventListener } from 'usehooks-ts';
+import React, {useState, useEffect} from "react";
+import { useEventListener } from 'usehooks-ts';
 
 import PreLoader from "./components/other/PreLoader";
 import useBlobity from "./components/blobity/useBlobity";
@@ -23,13 +23,13 @@ export default function Home() {
 
     const [isMobile, setIsMobile] = useState(false);
 
-    useEffectOnce(() => {
+    useEffect(() => {
         window.scrollTo({
             top: 0,
             left: 0,
         });
         setIsMobile(window.innerWidth < 768);
-    });
+    }, []);
 
     useEventListener('resize', () => {
         setIsMobile(window.innerWidth < 768);

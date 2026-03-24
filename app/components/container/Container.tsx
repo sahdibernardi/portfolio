@@ -65,8 +65,8 @@ const Container: React.FC<ContainerProps> = ({
     blur = true,
     borderRadius = 0,
     angle,
-    baseFrequency = "7",
-    numOctaves = 3,
+    baseFrequency = "0.8",
+    numOctaves = 4,
     children,
 }) => {
     const containerRef = useRef<HTMLDivElement>(null);

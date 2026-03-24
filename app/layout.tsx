@@ -1,6 +1,6 @@
 import "./globals.css";
 import React, { ReactNode } from "react";
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Inter } from "next/font/google";
 
 const syne = Inter({
@@ -44,7 +44,6 @@ export const metadata: Metadata = {
         "frontend engineer portfolio",
         "full-stack engineer portfolio"
     ],
-    colorScheme: "dark",
     openGraph: {
         title: "Sahra Di Bernardi - Software Engineer",
         description:
@@ -84,6 +83,10 @@ export const metadata: Metadata = {
         },
     },
     category: "technology",
+};
+
+export const viewport: Viewport = {
+    colorScheme: "dark",
 };
 
 type RootLayoutProps = {

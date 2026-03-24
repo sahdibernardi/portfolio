@@ -13,14 +13,14 @@ const About = () => {
                 <AnimatedTitle
                     text={"Who am I ?"}
                     className={
-                        "mb-10 text-left text-[40px] font-bold leading-[0.9em] tracking-tighter text-[#e4ded7] sm:text-[45px] md:mb-16 md:text-[60px] lg:text-[80px]"
+                        "mb-10 text-center sm:text-left text-[32px] font-bold leading-[0.9em] tracking-tighter text-[#e4ded7] sm:text-[45px] md:mb-16 md:text-[60px] lg:text-[80px]"
                     }
                     wordSpace={"mr-[14px]"}
                     charSpace={"mr-[0.001em]"}
                 />
                 <div className="mx-auto flex w-[100%] flex-col lg:max-w-[1200px] lg:flex-row lg:gap-20">
                     <div className="mb-10 flex w-[100%] flex-col gap-4 text-lg font-medium  leading-relaxed tracking-wide text-[#e4ded7]">
-                        <AnimatedBody text="Frontend Engineer with 4+ years of experience building high-impact applications in AI, Martech, and crypto. I specialize in React.js, Next.js, TypeScript, micro-frontends, and scalable architecture." />
+                        <AnimatedBody text="Frontend Engineer with 5+ years of experience building high-impact applications in AI, Martech, and crypto. I specialize in React.js, Next.js, TypeScript, micro-frontends, and scalable architecture." />
                         <AnimatedBody
                             delay={0.1}
                             text="Across roles at Lopti AI, RD Station, and blockchain startups, I've led critical frontend initiatives, guided engineering best practices, and delivered performance-driven solutions — cutting load times by 94.6%, reducing bugs by 72%, and accelerating development with reusable systems and design-system-driven components."
