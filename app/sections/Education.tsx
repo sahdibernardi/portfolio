@@ -18,27 +18,15 @@ const Education = () => {
         wordSpace={"mr-[14px]"}
         charSpace={"mr-[0.001em]"}
       />
-      <span className="my-8 text-center text-4xl font-bold text-[#9708de]">
-        Education
-      </span>
-      <span className="text-center text-lg">
-        Certified AWS Cloud Practitioner (2023)
-      </span>
-      <span className="text-center text-lg">
-        Bachelor in Software Engineering at UNOPAR (2024)
-      </span>
-      <span className="text-center text-lg">
-        Software Engineering Bootcamp (2022)
-      </span>
-      <span className="text-center text-lg">
-        Speaker at NodeBR Brasil (NodeBR Event - 2024)
-      </span>
+      <span className="my-8 text-center text-4xl font-bold text-[#9708de]">Education</span>
+      <span className="text-center text-lg">Certified AWS Cloud Practitioner (2023)</span>
+      <span className="text-center text-lg">Bachelor in Software Engineering at UNOPAR (2024)</span>
+      <span className="text-center text-lg">Software Engineering Bootcamp (2022)</span>
+      <span className="text-center text-lg">Speaker at NodeBR Brasil (NodeBR Event - 2024)</span>
       <span className="text-center text-lg">
         Speaker at DevFestSul (Google Developer Event - 2022)
       </span>
-      <span className="my-8 text-center text-4xl  font-bold text-[#9708de]">
-        Languages
-      </span>
+      <span className="my-8 text-center text-4xl  font-bold text-[#9708de]">Languages</span>
       <span className="text-center text-lg">Portuguese (fluent - C2)</span>
       <span className="text-center text-lg">English (fluent - C2)</span>
       <span className="text-center text-lg">Spanish (advanced - C1)</span>

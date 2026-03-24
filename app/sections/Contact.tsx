@@ -26,10 +26,7 @@ const Contact = () => {
         <div className="mt-8 flex w-full flex-col items-center justify-center gap-8 sm:mt-16 md:mt-12 md:flex-row md:items-start md:justify-between lg:mt-12 lg:max-w-[1440px]">
           {/* Question + email */}
           <div className="flex w-full max-w-[90%] flex-col items-center gap-3 text-center text-[14px] font-semibold uppercase text-[#e4ded7] sm:w-[350px] md:w-[310px] md:items-start md:text-left md:text-[16px] lg:w-[420px]">
-            <p>
-              Got a question, proposal, project, or want to work together on
-              something?
-            </p>
+            <p>Got a question, proposal, project, or want to work together on something?</p>
             <Link
               href="mailto:sahra.developer@gmail.com?subject=Lets%20work%20together!&body=Hello%2C%20I%20think%20we%20need%20you%20to%20work%20on%2Fcollaborate%20this%20particular%20product...%20Reach%20out%20as%20soon%20as%20you%20can."
               target="_blank"

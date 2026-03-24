@@ -48,8 +48,7 @@ export const projects = [
   {
     id: 1,
     name: "RD Station Marketing",
-    description:
-      "Largest Marketing Platform in LATAM with over 60.000 active users.",
+    description: "Largest Marketing Platform in LATAM with over 60.000 active users.",
     technologies: [SiJavascript, SiReact, SiRuby, SiRubyonrails],
     techNames: ["JavaScript", "React", "Ruby", "Ruby on Rails"],
     techLinks: [
@@ -119,8 +118,7 @@ export const projects = [
   {
     id: 5,
     name: "Website AIRE",
-    description:
-      "A fast and responsive website for AIRE cardiovascular physiotherapy",
+    description: "A fast and responsive website for AIRE cardiovascular physiotherapy",
     technologies: [SiTypescript, SiNextdotjs, SiReact, SiTailwindcss],
     techNames: ["TypeScript", "Next", "React", "Tailwind"],
     techLinks: [
@@ -141,11 +139,7 @@ export const projects = [
       "Crypto App integrated to brazil's banking systems that allows to transform PIX into USDT and Bitcoin",
     technologies: [SiTypescript, SiReact, SiNodedotjs],
     techNames: ["Typescript", "React", "Node"],
-    techLinks: [
-      "https://www.typescriptlang.org/",
-      "https://reactjs.org/",
-      "https://nodejs.org/",
-    ],
+    techLinks: ["https://www.typescriptlang.org/", "https://reactjs.org/", "https://nodejs.org/"],
     github: "",
     demo: "https://truther.to/",
     image: "/projects/truther.png",
@@ -154,8 +148,7 @@ export const projects = [
   {
     id: 7,
     name: "BCX Corretora",
-    description:
-      "Crypto exchange banking system directed to long-term investments and trade",
+    description: "Crypto exchange banking system directed to long-term investments and trade",
     technologies: [SiTypescript, SiReact, SiNodedotjs, SiNestjs],
     techNames: ["Typescript", "React", "Node", "Nest"],
     techLinks: [
@@ -172,8 +165,7 @@ export const projects = [
   {
     id: 8,
     name: "Nectus",
-    description:
-      "Mental health App and NGO. Focused on integral heathcare of workers",
+    description: "Mental health App and NGO. Focused on integral heathcare of workers",
     technologies: [SiJavascript, SiReact, SiCss3, SiHtml5],
     techNames: ["JavaScript", "React", "CSS3", "HTML5"],
     techLinks: [

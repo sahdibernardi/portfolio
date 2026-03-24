@@ -123,12 +123,7 @@ const Container: React.FC<ContainerProps> = ({
       <div className="border" />
       <div className="border-highlight" />
       <div className="grain">
-        <Grain
-          baseFrequency={baseFrequency}
-          numOctaves={numOctaves}
-          w={width}
-          h={height}
-        />
+        <Grain baseFrequency={baseFrequency} numOctaves={numOctaves} w={width} h={height} />
       </div>
     </div>
   );

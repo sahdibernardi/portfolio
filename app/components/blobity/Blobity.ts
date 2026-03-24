@@ -104,16 +104,7 @@ export default class Blobity {
     }
 
     this.kinetInstance = new Kinet({
-      names: [
-        "x",
-        "y",
-        "opacity",
-        "textOpacity",
-        "width",
-        "height",
-        "radius",
-        "scale",
-      ],
+      names: ["x", "y", "opacity", "textOpacity", "width", "height", "radius", "scale"],
       acceleration: this.kinetPresets[this.options.mode].acceleration,
       friction: this.kinetPresets[this.options.mode].friction,
     });
@@ -168,32 +159,25 @@ export default class Blobity {
       passive: true,
     });
 
-    this.prefersReducedMotionMediaQuery = window.matchMedia(
-      "(prefers-reduced-motion: reduce)"
-    );
+    this.prefersReducedMotionMediaQuery = window.matchMedia("(prefers-reduced-motion: reduce)");
     this.prefersReducedMotionMediaQuery.addEventListener(
       "change",
       this.updatePrefersReducedMotionSetting
     );
     this.updatePrefersReducedMotionSetting();
 
-    this.stickedToElementMutationObserver = new MutationObserver(
-      (mutations) => {
-        for (const mutation of mutations) {
-          mutation.removedNodes.forEach((el: any) => {
-            if (
-              el === this.stickedToElement ||
-              el.contains(this.stickedToElement)
-            ) {
-              this.resetStickedToElement();
-              this.resetStickedToElementMutationObserver();
-              this.resetMagnetic();
-              this.reset();
-            }
-          });
-        }
+    this.stickedToElementMutationObserver = new MutationObserver((mutations) => {
+      for (const mutation of mutations) {
+        mutation.removedNodes.forEach((el: any) => {
+          if (el === this.stickedToElement || el.contains(this.stickedToElement)) {
+            this.resetStickedToElement();
+            this.resetStickedToElementMutationObserver();
+            this.resetMagnetic();
+            this.reset();
+          }
+        });
       }
-    );
+    });
   }
 
   public updateOptions = (newOptions: Partial<Options>) => {
@@ -257,25 +241,17 @@ export default class Blobity {
       Object.entries(this.kinetInstance._instances)
         .filter(([name]) => name !== "scale")
         .forEach(([, instance]) => {
-          instance._friction =
-            1 - this.kinetPresets[this.options.mode].friction;
-          instance._acceleration =
-            this.kinetPresets[this.options.mode].acceleration;
+          instance._friction = 1 - this.kinetPresets[this.options.mode].friction;
+          instance._acceleration = this.kinetPresets[this.options.mode].acceleration;
         });
 
       if (!this.stickedToElement && !this.sticketToElementTooltip) {
         if (newOptions.radius !== undefined) {
-          this.kinetInstance[this.kinetDefaultMethod](
-            "radius",
-            this.options.radius
-          );
+          this.kinetInstance[this.kinetDefaultMethod]("radius", this.options.radius);
         }
 
         this.kinetInstance[this.kinetDefaultMethod]("width", this.options.size);
-        this.kinetInstance[this.kinetDefaultMethod](
-          "height",
-          this.options.size
-        );
+        this.kinetInstance[this.kinetDefaultMethod]("height", this.options.size);
         this.kinetInstance[this.kinetDefaultMethod](
           "x",
           this.lastKnownCoordinates.x - this.options.size / 2
@@ -364,11 +340,7 @@ export default class Blobity {
     this.manuallySetFocusedElement = null;
     this.manuallySetTooltipText = text;
 
-    this.displayTooltip(
-      text,
-      this.lastKnownCoordinates.x,
-      this.lastKnownCoordinates.y
-    );
+    this.displayTooltip(text, this.lastKnownCoordinates.x, this.lastKnownCoordinates.y);
   };
 
   public reset = () => {
@@ -425,16 +397,10 @@ export default class Blobity {
 
         const magnetic = element.getAttribute("data-blobity-magnetic");
         if (!this.reduceMotionSetting) {
-          if (
-            magnetic === "true" ||
-            (this.options.magnetic && magnetic !== "false")
-          ) {
+          if (magnetic === "true" || (this.options.magnetic && magnetic !== "false")) {
             this.currentMagnetic = new Magnetic(element);
             this.currentMagnetic.onTick = () => {
-              if (
-                !this.activeTooltip &&
-                this.activeFocusedElement === element
-              ) {
+              if (!this.activeTooltip && this.activeFocusedElement === element) {
                 const { width, height, x, y } = element.getBoundingClientRect();
                 const radius = element.getAttribute("data-blobity-radius");
 
@@ -547,23 +513,11 @@ export default class Blobity {
         this.highlightElement(this.activeFocusedElement);
       } else {
         this.kinetInstance[this.kinetDefaultMethod]("textOpacity", 0);
-        this.kinetInstance[this.kinetDefaultMethod](
-          "x",
-          event.clientX - this.options.size / 2
-        );
-        this.kinetInstance[this.kinetDefaultMethod](
-          "y",
-          event.clientY - this.options.size / 2
-        );
+        this.kinetInstance[this.kinetDefaultMethod]("x", event.clientX - this.options.size / 2);
+        this.kinetInstance[this.kinetDefaultMethod]("y", event.clientY - this.options.size / 2);
         this.kinetInstance[this.kinetDefaultMethod]("width", this.options.size);
-        this.kinetInstance[this.kinetDefaultMethod](
-          "height",
-          this.options.size
-        );
-        this.kinetInstance[this.kinetDefaultMethod](
-          "radius",
-          this.options.size / 2
-        );
+        this.kinetInstance[this.kinetDefaultMethod]("height", this.options.size);
+        this.kinetInstance[this.kinetDefaultMethod]("radius", this.options.size / 2);
       }
     } else {
       this.initialized = true;
@@ -601,10 +555,7 @@ export default class Blobity {
     this.disablingStickedToElementTimeout = setTimeout(() => {
       this.kinetInstance[this.kinetDefaultMethod]("width", this.options.size);
       this.kinetInstance[this.kinetDefaultMethod]("height", this.options.size);
-      this.kinetInstance[this.kinetDefaultMethod](
-        "radius",
-        this.options.size / 2
-      );
+      this.kinetInstance[this.kinetDefaultMethod]("radius", this.options.size / 2);
       this.kinetInstance[this.kinetDefaultMethod]("x", x);
       this.kinetInstance[this.kinetDefaultMethod]("y", y);
     });
@@ -635,18 +586,12 @@ export default class Blobity {
   ) {
     this.clear();
 
-    const maxDelta = this.activeFocusedElement
-      ? 0
-      : (this.options.size / 8) * 7;
+    const maxDelta = this.activeFocusedElement ? 0 : (this.options.size / 8) * 7;
 
     x = x * window.devicePixelRatio;
     y = y * window.devicePixelRatio;
-    width =
-      (this.activeTooltip ? width : Math.max(width, maxDelta)) *
-      window.devicePixelRatio;
-    height =
-      (this.activeTooltip ? height : Math.max(height, maxDelta)) *
-      window.devicePixelRatio;
+    width = (this.activeTooltip ? width : Math.max(width, maxDelta)) * window.devicePixelRatio;
+    height = (this.activeTooltip ? height : Math.max(height, maxDelta)) * window.devicePixelRatio;
     radius = radius * window.devicePixelRatio;
     velocityX = velocityX * window.devicePixelRatio;
     velocityY = velocityY * window.devicePixelRatio;
@@ -665,8 +610,7 @@ export default class Blobity {
         this.options.kineticMorphing &&
         Math.abs(width - this.options.size * window.devicePixelRatio) < 10 &&
         Math.abs(height - this.options.size * window.devicePixelRatio) < 10 &&
-        Math.abs(radius - (this.options.size * window.devicePixelRatio) / 2) <
-          10;
+        Math.abs(radius - (this.options.size * window.devicePixelRatio) / 2) < 10;
 
       if (activateBlur) {
         const angle = (Math.atan2(velocityY, velocityX) * 180) / Math.PI + 180;
@@ -678,10 +622,7 @@ export default class Blobity {
 
       const cumulativeVelocity = activateBlur
         ? Math.min(
-            Math.sqrt(
-              Math.pow(Math.abs(velocityX), 2) +
-                Math.pow(Math.abs(velocityY), 2)
-            ) * 2, // so the distortion starts sooner
+            Math.sqrt(Math.pow(Math.abs(velocityX), 2) + Math.pow(Math.abs(velocityY), 2)) * 2, // so the distortion starts sooner
             60 // shape becomes too distorted once velocity is too big
           ) / 2
         : 0;
@@ -740,10 +681,8 @@ export default class Blobity {
                     ${this.fontColor.b}, ${textOpacity / 100})`;
         ctx.fillText(
           this.activeTooltip,
-          this.options.tooltipPadding * window.devicePixelRatio -
-            ((scale - 100) / 100) * width,
-          this.options.tooltipPadding * window.devicePixelRatio -
-            ((scale - 100) / 100) * height
+          this.options.tooltipPadding * window.devicePixelRatio - ((scale - 100) / 100) * width,
+          this.options.tooltipPadding * window.devicePixelRatio - ((scale - 100) / 100) * height
         );
       }
     }

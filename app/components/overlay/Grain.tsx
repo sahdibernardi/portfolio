@@ -24,11 +24,7 @@ const Grain: React.FC<GrainProps> = ({
       preserveAspectRatio="none"
     >
       <filter id="noiseFilter">
-        <feTurbulence
-          type="fractalNoise"
-          baseFrequency={baseFrequency}
-          numOctaves={numOctaves}
-        />
+        <feTurbulence type="fractalNoise" baseFrequency={baseFrequency} numOctaves={numOctaves} />
       </filter>
       <rect width="100%" height="100%" filter="url(#noiseFilter)" />
     </svg>

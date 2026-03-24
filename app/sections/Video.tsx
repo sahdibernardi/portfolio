@@ -20,18 +20,10 @@ const Video = () => {
       />
       <video controls>
         <source src="introVideo.mp4" type="video/mp4" />
-        <track
-          kind="captions"
-          src="captions.vtt"
-          srcLang="pt"
-          label="Português"
-          default
-        />
+        <track kind="captions" src="captions.vtt" srcLang="pt" label="Português" default />
         Your browser does not support the video tag.
       </video>
-      <span className="text-sm">
-        This video was recorded by the end of 2023.
-      </span>
+      <span className="text-sm">This video was recorded by the end of 2023.</span>
     </section>
   );
 };

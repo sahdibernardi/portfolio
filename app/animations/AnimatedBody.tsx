@@ -8,11 +8,7 @@ type AnimatedBodyProps = {
   delay?: number;
 };
 
-export default function AnimatedBody({
-  text,
-  className,
-  delay,
-}: AnimatedBodyProps) {
+export default function AnimatedBody({ text, className, delay }: AnimatedBodyProps) {
   const ctrls = useAnimation();
 
   const { ref, inView } = useInView({

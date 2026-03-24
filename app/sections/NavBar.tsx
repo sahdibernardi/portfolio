@@ -54,10 +54,7 @@ export default function NavBar() {
       </nav>
 
       {/* ── Mobile (below sm) ── */}
-      <div
-        style={{ position: "fixed", top: 24, right: 24, zIndex: 9999 }}
-        className="sm:hidden"
-      >
+      <div style={{ position: "fixed", top: 24, right: 24, zIndex: 9999 }} className="sm:hidden">
         {/* Circle toggle button */}
         <button
           type="button"

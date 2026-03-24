@@ -102,9 +102,7 @@ const ProjectCard = ({
           />
           <AnimatedBody
             text={description}
-            className={
-              "mt-4 w-[90%] max-w-[457px] text-[16px] font-semibold text-[#95979D] "
-            }
+            className={"mt-4 w-[90%] max-w-[457px] text-[16px] font-semibold text-[#95979D] "}
           />
           <div className="col-start-1 col-end-2 mt-9 mb-9 grid grid-cols-5 gap-5">
             {technologies.map((IconComponent, id) => (

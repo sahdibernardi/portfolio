@@ -8,7 +8,7 @@
     "build:dev": "NODE_ENV=production BRANCH=dev next build",
     "start": "next start",
     "lint": "next lint",
-    "lint:fix": "eslint --fix --ext ts,tsx app/ && prettier --write app/",
+    "lint:fix": "prettier --write app/ && eslint --fix --ext ts,tsx app/",
     "type-check": "tsc"
   },
   "dependencies": {

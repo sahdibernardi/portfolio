@@ -40,9 +40,7 @@ export default class Magnetic {
     this.kinetInstance.on("tick", (instances) => {
       this.element.style.transform = `translate3d(${instances.x.current}px, ${
         instances.y.current
-      }px, 0) rotateY(${instances.x.current / 2}deg) rotateX(${
-        instances.y.current / 2
-      }deg)`;
+      }px, 0) rotateY(${instances.x.current / 2}deg) rotateX(${instances.y.current / 2}deg)`;
       this.onTick && this.onTick();
     });
 
@@ -75,9 +73,7 @@ export default class Magnetic {
   };
 
   private getDistance(x: number, y: number) {
-    return Math.round(
-      Math.sqrt(Math.pow(this.center.x - x, 2) + Math.pow(this.center.y - y, 2))
-    );
+    return Math.round(Math.sqrt(Math.pow(this.center.x - x, 2) + Math.pow(this.center.y - y, 2)));
   }
 
   render(distance: number, x: number, y: number) {
