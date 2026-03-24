@@ -29,7 +29,7 @@
   },
   "include": [
     ".next/types/**/*.ts",
-    "app/work-section/projectDetails.ts",
+    "app/components/work/projectDetails.ts",
     "next-env.d.ts",
     "**/*.ts",
     "**/*.tsx",

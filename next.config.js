@@ -16,18 +16,16 @@ const nextConfig = {
     },
   },
   devIndicators: {
-    buildActivityPosition: "top-right",
+    position: "top-right",
   },
-  experimental: {
-    legacyBrowsers: false,
-    swcFileReading: true,
-    appDir: true,
-  },
-  optimizeFonts: true,
   productionBrowserSourceMaps: isProduction,
-  swcMinify: !isProduction,
   images: {
-    domains: ["raw.githubusercontent.com"],
+    remotePatterns: [
+      {
+        protocol: "https",
+        hostname: "raw.githubusercontent.com",
+      },
+    ],
   },
 };
 
